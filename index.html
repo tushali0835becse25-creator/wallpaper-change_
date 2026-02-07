@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Wallpaper Change</title>
+
+    <style>
+        body {
+            height: 100vh;
+            margin: 0;
+            background-size: contain;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+    </style>
+</head>
+
+<body>
+
+<script>
+    let wallpapers = [
+        "https://pbs.twimg.com/media/GVzGc1-WQAE6Ywe.jpg",
+        "https://i.ytimg.com/vi/rkrgE_GvTNk/oardefault.jpg?sqp=-oaymwEYCJQDENAFSFqQAgHyq4qpAwcIARUAAIhC&rs=AOn4CLBLFPZP7bACRAFTZBqca4sa-QoMCw&usqp=CCk",
+        "https://preview.redd.it/the-beautiful-images-of-lord-krishna-and-radha-rani-which-v0-7w1wvdk6t5qe1.jpg?width=600&format=pjpg&auto=webp&s=c5a13373cadd17c23b865662a1175250f309fed3",
+        "https://i.pinimg.com/736x/61/04/2d/61042d62f0290a1200404af6b1e7ddfa.jpg",
+        "https://i.pinimg.com/736x/21/24/53/212453511838854df1d57d69be8332dc.jpg",
+        "https://i.pinimg.com/1200x/4a/ef/70/4aef70315d8876edb6bda54a356ecde9.jpg",
+        "https://i.pinimg.com/736x/32/2d/a5/322da5106da46470d26ed5ae66fa46a4.jpg",
+        "https://i.pinimg.com/736x/ae/cd/ba/aecdbaf8ac48cfb47cf14af0cc15eca5.jpg",
+        "https://i.pinimg.com/1200x/8c/13/c5/8c13c5b0694109b6c8ff31cdd9b40a4b.jpg",
+        "https://i.pinimg.com/736x/b6/4d/32/b64d32a9e89337144e614a8dacfee7a9.jpg",
+        "https://i.pinimg.com/736x/50/a8/a3/50a8a3df5f8576ae47583aa560139e51.jpg",
+        "https://i.pinimg.com/736x/89/8e/6d/898e6d96d3fb5f415591a9c4b168f2dc.jpg",
+        "https://i.pinimg.com/736x/02/c9/94/02c99449b6b8cd009323d8bfe95bd04e.jpg",
+        "https://i.pinimg.com/736x/34/dd/88/34dd88ff3ebe8bc8fd0a41a341528d02.jpg",
+    ];
+
+    let randomIndex = Math.floor(Math.random() * wallpapers.length);
+    document.body.style.backgroundImage =
+        "url('" + wallpapers[randomIndex] + "')";
+</script>
+
+</body>
+</html>
+
